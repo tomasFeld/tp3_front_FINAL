@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP 3 - Personajes Rick and Morty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="filtros-container">
+        <h1>Personajes de Rick y Morty</h1>
+        <div class="controles-filtro">
+            <input type="text" id="busqueda" placeholder="Buscar por nombre, especie o estado...">
+            
+            <select id="filtroEspecie">
+                <option value="">Todas las especies</option>
+            </select>
+
+            <select id="filtroEstado">
+                <option value="">Todos los estados</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="personajes-container" id="personajesContainer">
+    </main>
+
+    <section class="addCharacter">
+        <h2>Agregar nuevo personaje</h2>
+        <form id="agregarPersonajeForm">
+            <input type="text" id="nombrePersonaje" placeholder="Nombre del personaje" required>
+            <input type="text" id="especiePersonaje" placeholder="Especie" required>
+            <input type="text" id="estadoPersonaje" placeholder="Estado" required>
+            <input type="text" id="origenPersonaje" placeholder="Origen " required>
+            <input type="url" id="imagenPersonaje" placeholder="URL de la imagen">
+            <button type="submit">Agregar Personaje</button>
+        </form>
+    </section>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
